@@ -24,7 +24,7 @@ icon = pygame.image.load("UFO.jpg")
 pygame.display.set_icon(icon)
 
 playerImg = pygame.image.load('player.png')
-playerImg = pygame.transform.scale(playerImg,(100,100)) 
+playerImg = pygame.transform.scale(playerImg,(100,100))
 playerX = PLAYER_START_X             
 playerY = PLAYER_START_Y
 playerX_change = 0
